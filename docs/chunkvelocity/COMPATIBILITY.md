@@ -1,0 +1,8 @@
+# Compatibility, licensing and safety
+
+- Starting branch ver/1.21.1 has MIT root LICENSE with ishland copyright. Preserve it; audit each submodule, dependency, source file and exact revision separately. Do not assume latest branch licenses apply to this branch or vice versa.
+- Fabric 1.21.1 is the initial target; build, dedicated-server startup and client compatibility are unverified. NeoForge/Forge are research only. Keep C2ME mod ID initially to prevent duplicate installation; do not publish under upstream project IDs.
+- Investigate C2ME modules and compatible Lithium/lighting/network mods before adding optimizations. Do not combine independent chunk engine replacements (e.g. Moonrise) blindly. ChunkPilot and SuperChunk are reference candidates only; inspect license provenance and exact versions before copying code. No proprietary GPU module code.
+- Test vanilla worldgen, datapacks (e.g. Terralith/Tectonic), representative modded structures/dimensions and other popular mods on exact versions. List each as untested until demonstrated. Document configs and reproducible failures. Avoid promises of universal compatibility.
+- Save safety: disposable test worlds only; preserve generation dependencies, collision, lighting, thread confinement, save/reload and shutdown semantics. Test concurrent players, teleports, unloads, restarts, exceptions, negative coordinates, dimension switches and memory pressure.
+- Upstream build uses upstream publishing IDs and environment variables; never run release/upload tasks or provide credentials. Audit inherited workflows before enabling new CI. No public artifacts or releases until project naming, notices and workflow safety are reviewed.
